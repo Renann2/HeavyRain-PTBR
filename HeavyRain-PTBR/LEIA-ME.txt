@@ -1,0 +1,62 @@
+﻿HEAVY RAIN - TRADUÇÃO PT-BR (fã)
+================================
+
+Tradução não oficial para português do Brasil do Heavy Rain (Quantic Dream),
+feita em cima das legendas oficiais em português de Portugal.
+Feita para a versão da Steam (Windows).
+Tradução: Renan (https://steamcommunity.com/id/_renan/)
+
+O que está traduzido
+--------------------
+- Todas as legendas e diálogos (mais de 3.500 falas)
+- Pensamentos e escolhas que aparecem na tela (os textos que giram em volta
+  do personagem)
+- Menus, opções, menu de pausa, tutoriais e avisos
+- Nome do idioma na seleção: PT (BRASIL)
+
+A tradução troca o português de Portugal pelo do Brasil: "tu" vira "você",
+"estou a fazer" vira "estou fazendo", "rato" vira "mouse", "miúdo" vira
+"garoto" e assim por diante.
+
+Limitação: cada frase precisa caber no espaço da frase original do jogo.
+Por isso algumas falas foram um pouco resumidas.
+
+COMO INSTALAR
+-------------
+1. Extraia esta pasta (HeavyRain-PTBR) em qualquer lugar.
+   Dica: dentro da pasta do jogo é o jeito mais fácil.
+   (Steam > botão direito no Heavy Rain > Gerenciar > Ver arquivos locais)
+2. Feche o jogo.
+3. Dê dois cliques em INSTALAR.bat e espere terminar (leva alguns minutos).
+4. Abra o Heavy Rain pela Steam e escolha o idioma PT (BRASIL).
+
+O instalador acha a pasta do jogo sozinho e confere se os arquivos são os
+originais da Steam. Ele não apaga nem sobrescreve nada do jogo: os textos
+novos são gravados no fim dos arquivos de dados, e uma cópia dos índices
+originais fica na pasta "_backup_traducao", dentro da pasta do jogo.
+Precisa de uns 2,5 GB livres no disco do jogo.
+
+COMO REMOVER
+------------
+Dê dois cliques em DESINSTALAR.bat. Ele devolve o jogo ao original.
+Ou use na Steam: botão direito no Heavy Rain > Propriedades > Arquivos
+instalados > Verificar integridade dos arquivos.
+
+PROBLEMAS COMUNS
+----------------
+- "Os arquivos do jogo não são os originais esperados": o jogo foi
+  atualizado ou já foi modificado. Verifique a integridade dos arquivos na
+  Steam e rode o INSTALAR.bat de novo. Se o jogo tiver atualizado, espere uma
+  versão nova da tradução.
+- O Windows avisou sobre o .bat: clique em "Mais informações" > "Executar
+  assim mesmo". O .bat só chama o script arquivos\instalar.ps1, que você pode
+  abrir no Bloco de Notas e ler.
+- Atualização da Steam ou "Verificar integridade": a tradução some. Rode o
+  INSTALAR.bat de novo.
+
+O save do jogo não é alterado. Dá pra instalar e remover sem perder progresso.
+
+Este pacote NÃO contém o jogo. Ele só tem os textos traduzidos e funciona em
+cima de uma cópia original do Heavy Rain. Todos os direitos do jogo
+pertencem à Quantic Dream.
+Compre o jogo: https://store.steampowered.com/app/960910/Heavy_Rain/
